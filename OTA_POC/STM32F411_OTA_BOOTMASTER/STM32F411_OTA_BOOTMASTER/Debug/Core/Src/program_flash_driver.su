@@ -1,0 +1,6 @@
+../Core/Src/program_flash_driver.c:78:6:PFD_Erase_Application	32	static
+../Core/Src/program_flash_driver.c:105:6:PFD_Program_Application	32	static
+../Core/Src/program_flash_driver.c:169:6:PFD_Write_Flash	40	static
+../Core/Src/program_flash_driver.c:190:6:PFD_Firmware_To_Run	24	static,ignoring_inline_asm
+../Core/Src/program_flash_driver.c:224:6:PFD_Firmware_Update_Check	8	static
+../Core/Src/program_flash_driver.c:242:6:PFM_APP_Firmware_Check	16	static

@@ -1,0 +1,19 @@
+../Application/User/Core/Mq2_sensor/Src/MQ2_Sensor.cpp:49:1:MQ2Sensor::MQ2Sensor(ADC_HandleTypeDef*, UART_HandleTypeDef*)	1
+../Application/User/Core/Mq2_sensor/Src/MQ2_Sensor.cpp:61:11:MQ2Status MQ2Sensor::begin()	2
+../Application/User/Core/Mq2_sensor/Src/MQ2_Sensor.cpp:75:6:void MQ2Sensor::close()	1
+../Application/User/Core/Mq2_sensor/Src/MQ2_Sensor.cpp:90:8:float* MQ2Sensor::readAll(bool)	3
+../Application/User/Core/Mq2_sensor/Src/MQ2_Sensor.cpp:112:7:float MQ2Sensor::readLPG()	5
+../Application/User/Core/Mq2_sensor/Src/MQ2_Sensor.cpp:123:7:float MQ2Sensor::readCO()	5
+../Application/User/Core/Mq2_sensor/Src/MQ2_Sensor.cpp:134:7:float MQ2Sensor::readSmoke()	5
+../Application/User/Core/Mq2_sensor/Src/MQ2_Sensor.cpp:151:7:float MQ2Sensor::calculateResistance(int)	2
+../Application/User/Core/Mq2_sensor/Src/MQ2_Sensor.cpp:161:7:float MQ2Sensor::calibrateSensor()	2
+../Application/User/Core/Mq2_sensor/Src/MQ2_Sensor.cpp:178:7:float MQ2Sensor::readSensorRaw()	1
+../Application/User/Core/Mq2_sensor/Src/MQ2_Sensor.cpp:190:7:float MQ2Sensor::getPercentage(float*)	2
+../Application/User/Core/Mq2_sensor/Src/MQ2_Sensor.cpp:206:6:bool MQ2Sensor::isCalibrated() const	1
+../Application/User/Core/Mq2_sensor/Src/MQ2_Sensor.cpp:214:6:void MQ2Sensor::printUART(const char*)	1
+../Application/User/Core/Mq2_sensor/Src/MQ2_Sensor.cpp:226:6:static void MQ2Sensor::handleADCInterrupt()	1
+../Application/User/Core/Mq2_sensor/Src/MQ2_Sensor.cpp:235:6:static void MQ2Sensor::taskFunction(void*)	5
+../Application/User/Core/Mq2_sensor/Src/MQ2_Sensor.cpp:279:11:static MQ2Status MQ2Sensor::startSensorTask()	3
+../Application/User/Core/Mq2_sensor/Src/MQ2_Sensor.cpp:307:17:void Handle_ADC2_Conversion()	1
+../Application/User/Core/Mq2_sensor/Src/MQ2_Sensor.cpp:315:25:void* get_mq2_task_handle()	1
+../Application/User/Core/Mq2_sensor/Src/MQ2_Sensor.cpp:323:22:MQ2Status MQ2Sensor_Start()	1

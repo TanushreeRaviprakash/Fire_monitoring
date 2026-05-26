@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextDatabase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="texts.xsd" Version="4.25.0">
+  <Languages>
+    <Language Id="GB" />
+  </Languages>
+  <Texts>
+    <TextGroup Id="Group1" />
+    <TextGroup Id="Unsorted">
+      <Text Id="__SingleUse_U3EQ" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">HISTORY</Translation>
+      </Text>
+      <Text Id="__SingleUse_7TTJ" Alignment="Left" TypographyId="DAT">
+        <Translation Language="GB">Data Logs</Translation>
+      </Text>
+      <Text Id="__SingleUse_EH03" Alignment="Left" TypographyId="Time_select">
+        <Translation Language="GB">20</Translation>
+      </Text>
+      <Text Id="__SingleUse_PNNY" Alignment="Center" TypographyId="Time_select">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_1OK9" Alignment="Left" TypographyId="Time_select">
+        <Translation Language="GB">20</Translation>
+      </Text>
+      <Text Id="__SingleUse_2ZHS" Alignment="Center" TypographyId="Time_select">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_KQQR" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Smoke</Translation>
+      </Text>
+      <Text Id="__SingleUse_KKZ0" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">LPG</Translation>
+      </Text>
+      <Text Id="__SingleUse_JW4R" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">CO</Translation>
+      </Text>
+      <Text Id="__SingleUse_2TF5" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Humidity</Translation>
+      </Text>
+      <Text Id="__SingleUse_V1CQ" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Temperature</Translation>
+      </Text>
+      <Text Id="__SingleUse_KW2V" Alignment="Left" TypographyId="LPG">
+        <Translation Language="GB">TIme (sec)</Translation>
+      </Text>
+      <Text Id="__SingleUse_D7QV" Alignment="Right" TypographyId="Small">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_GZ6C" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_HZ6N" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">SMOKE INDEX</Translation>
+      </Text>
+      <Text Id="__SingleUse_92UV" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">00</Translation>
+      </Text>
+      <Text Id="__SingleUse_1BZF" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">No</Translation>
+      </Text>
+      <Text Id="__SingleUse_PA8D" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Yes</Translation>
+      </Text>
+      <Text Id="__SingleUse_24HH" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Turn Off Buzzer?</Translation>
+      </Text>
+      <Text Id="__SingleUse_0JMI" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">No</Translation>
+      </Text>
+      <Text Id="__SingleUse_L3WW" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Yes</Translation>
+      </Text>
+      <Text Id="__SingleUse_N85C" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Fire Detected! &lt;&gt;%&#10;Take immediate precautions</Translation>
+      </Text>
+      <Text Id="__SingleUse_1C2L" Alignment="Left" TypographyId="Time_select">
+        <Translation Language="GB">20</Translation>
+      </Text>
+      <Text Id="__SingleUse_700X" Alignment="Center" TypographyId="Time_select">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_6SQ5" Alignment="Left" TypographyId="LPG">
+        <Translation Language="GB">TIme (sec)</Translation>
+      </Text>
+      <Text Id="__SingleUse_Q3TN" Alignment="Right" TypographyId="Small">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_JKSJ" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_6GDQ" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">HEAT INDEX</Translation>
+      </Text>
+      <Text Id="__SingleUse_UYNY" Alignment="Center" TypographyId="LPG">
+        <Translation Language="GB">(%)&#10;e&#10;m&#10;a&#10;l&#10;F</Translation>
+      </Text>
+      <Text Id="__SingleUse_ME42" Alignment="Left" TypographyId="LPG">
+        <Translation Language="GB">TIme (sec)</Translation>
+      </Text>
+      <Text Id="__SingleUse_N0KO" Alignment="Right" TypographyId="Small">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_XMR2" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_EKR4" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">FLAME</Translation>
+      </Text>
+      <Text Id="__SingleUse_MYGR" Alignment="Left" TypographyId="DAT">
+        <Translation Language="GB">Smoke</Translation>
+      </Text>
+      <Text Id="__SingleUse_NCYS" Alignment="Left" TypographyId="DAT">
+        <Translation Language="GB">Heat Index</Translation>
+      </Text>
+      <Text Id="__SingleUse_XBP4" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">GRAPHS</Translation>
+      </Text>
+      <Text Id="__SingleUse_04YH" Alignment="Left" TypographyId="DAT">
+        <Translation Language="GB">Flame</Translation>
+      </Text>
+      <Text Id="__SingleUse_4WIV" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Graphs</Translation>
+      </Text>
+      <Text Id="__SingleUse_I9LU" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">No</Translation>
+      </Text>
+      <Text Id="__SingleUse_YGPF" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Yes</Translation>
+      </Text>
+      <Text Id="__SingleUse_D28I" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Save Changes?</Translation>
+      </Text>
+      <Text Id="__SingleUse_BRDT" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">OK</Translation>
+      </Text>
+      <Text Id="__SingleUse_BCN8" Alignment="Left" TypographyId="Time_select">
+        <Translation Language="GB">20</Translation>
+      </Text>
+      <Text Id="__SingleUse_114B" Alignment="Center" TypographyId="Time_select">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_7Z5Q" Alignment="Left" TypographyId="Hr">
+        <Translation Language="GB">20</Translation>
+      </Text>
+      <Text Id="__SingleUse_S0PO" Alignment="Center" TypographyId="Hr">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_A18Y" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Year</Translation>
+      </Text>
+      <Text Id="__SingleUse_FNEK" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Month</Translation>
+      </Text>
+      <Text Id="__SingleUse_O0LI" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Date</Translation>
+      </Text>
+      <Text Id="__SingleUse_P4JR" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Minute</Translation>
+      </Text>
+      <Text Id="__SingleUse_RQ0P" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Hour</Translation>
+      </Text>
+      <Text Id="__SingleUse_CPXD" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">Off Alarm</Translation>
+      </Text>
+      <Text Id="__SingleUse_6ZVO" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">Date and Time</Translation>
+      </Text>
+      <Text Id="__SingleUse_T0ZS" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">SETTINGS</Translation>
+      </Text>
+      <Text Id="__SingleUse_PHOJ" Alignment="Left" TypographyId="DAT">
+        <Translation Language="GB">Date and Time</Translation>
+      </Text>
+      <Text Id="__SingleUse_Q9T3" Alignment="Left" TypographyId="Settings">
+        <Translation Language="GB">Settings</Translation>
+      </Text>
+      <Text Id="__SingleUse_7GMJ" Alignment="Left" TypographyId="Time_font">
+        <Translation Language="GB">00:00</Translation>
+      </Text>
+      <Text Id="__SingleUse_2C3Z" Alignment="Left" TypographyId="Time_font">
+        <Translation Language="GB">Time:&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_C4Q9" Alignment="Left" TypographyId="Date_font">
+        <Translation Language="GB">00:00:0000</Translation>
+      </Text>
+      <Text Id="__SingleUse_VMHU" Alignment="Left" TypographyId="Date_font">
+        <Translation Language="GB">Date:&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_SDFP" Alignment="Left" TypographyId="Smoke">
+        <Translation Language="GB">0.000</Translation>
+      </Text>
+      <Text Id="__SingleUse_JQ95" Alignment="Left" TypographyId="Smoke">
+        <Translation Language="GB">Smoke:&lt;value&gt; ppm</Translation>
+      </Text>
+      <Text Id="__SingleUse_0YIA" Alignment="Left" TypographyId="CO">
+        <Translation Language="GB">0.000</Translation>
+      </Text>
+      <Text Id="__SingleUse_ZI9C" Alignment="Left" TypographyId="CO">
+        <Translation Language="GB">CO:&lt;value&gt; ppm</Translation>
+      </Text>
+      <Text Id="__SingleUse_4EYB" Alignment="Left" TypographyId="LPG">
+        <Translation Language="GB">0.000</Translation>
+      </Text>
+      <Text Id="__SingleUse_HTE0" Alignment="Left" TypographyId="LPG">
+        <Translation Language="GB">LPG:&lt;value&gt; ppm</Translation>
+      </Text>
+      <Text Id="__SingleUse_D08S" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Gas</Translation>
+      </Text>
+      <Text Id="__SingleUse_C64W" Alignment="Left" TypographyId="Flame_Typography">
+        <Translation Language="GB">00</Translation>
+      </Text>
+      <Text Id="__SingleUse_H958" Alignment="Left" TypographyId="Flame_Typography">
+        <Translation Language="GB">Flame : &lt;value&gt;%</Translation>
+      </Text>
+      <Text Id="__SingleUse_3JES" Alignment="Left" TypographyId="Hum_Typography">
+        <Translation Language="GB">00</Translation>
+      </Text>
+      <Text Id="__SingleUse_UHM6" Alignment="Left" TypographyId="Hum_Typography">
+        <Translation Language="GB">Humidity : &lt;value&gt; %</Translation>
+      </Text>
+      <Text Id="__SingleUse_YBSN" Alignment="Left" TypographyId="Temp_typography">
+        <Translation Language="GB">00</Translation>
+      </Text>
+      <Text Id="__SingleUse_DHEJ" Alignment="Left" TypographyId="Temp_typography">
+        <Translation Language="GB">&lt;value&gt; C</Translation>
+      </Text>
+      <Text Id="__SingleUse_7J56" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Flame</Translation>
+      </Text>
+      <Text Id="__SingleUse_B0IT" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Temperature</Translation>
+      </Text>
+      <Text Id="__SingleUse_Z8MS" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">Menu</Translation>
+      </Text>
+      <Text Id="__SingleUse_BWI7" Alignment="Left" TypographyId="Typography_02">
+        <Translation Language="GB">FIRE MONITORING SYSTEM</Translation>
+      </Text>
+    </TextGroup>
+  </Texts>
+  <Typographies>
+    <Typography Id="Default" Font="verdana.ttf" Size="20" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0x22-0x7e" />
+    <Typography Id="Large" Font="verdana.ttf" Size="40" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0-9" />
+    <Typography Id="Small" Font="verdana.ttf" Size="10" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WidgetWildcardCharacters="-., 0123456789" />
+    <Typography Id="Typography_00" Font="verdana.ttf" Size="20" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="Typography_01" Font="verdana.ttf" Size="20" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="Typography_02" Font="arialbi.ttf" Size="32" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="Temp_typography" Font="arialbi.ttf" Size="30" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0-9" />
+    <Typography Id="Hum_Typography" Font="verdana.ttf" Size="20" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0-9" />
+    <Typography Id="Flame_Typography" Font="verdana.ttf" Size="19" Bpp="4" IsVector="no" Direction="LTR" WildcardCharacterRanges="0-9" />
+    <Typography Id="Smoke_Typography" Font="verdana.ttf" Size="20" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0-9" />
+    <Typography Id="LPG" Font="verdana.ttf" Size="15" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="." WildcardCharacterRanges="0-9,A-Z,a-z" />
+    <Typography Id="CO" Font="verdana.ttf" Size="15" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="." WildcardCharacterRanges="0-9,A-Z,a-z" />
+    <Typography Id="Smoke" Font="verdana.ttf" Size="15" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="." WildcardCharacterRanges="0-9,A-Z,a-z" />
+    <Typography Id="Date_font" Font="verdana.ttf" Size="15" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters=":" WildcardCharacterRanges="0-9,A-Z,a-z" />
+    <Typography Id="Time_font" Font="verdana.ttf" Size="15" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="Settings" Font="verdana.ttf" Size="20" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="DAT" Font="verdana.ttf" Size="15" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="Time_select" Font="verdanab.ttf" Size="20" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="=,:" WildcardCharacterRanges="0-9,a-z,A-Z" />
+    <Typography Id="Hr" Font="verdanab.ttf" Size="15" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0-9" />
+  </Typographies>
+</TextDatabase>

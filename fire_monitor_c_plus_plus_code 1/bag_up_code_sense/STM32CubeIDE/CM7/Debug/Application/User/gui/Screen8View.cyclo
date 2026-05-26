@@ -1,0 +1,15 @@
+../../CM7/../../CM7/Middlewares/ST/touchgfx/framework/include/touchgfx/Screen.hpp:104:18:virtual void touchgfx::Screen::afterTransition()	1
+../../CM7/../../CM7/Middlewares/ST/touchgfx/framework/include/touchgfx/Screen.hpp:144:18:virtual void touchgfx::Screen::handleTickEvent()	1
+../../CM7/../../CM7/Middlewares/ST/touchgfx/framework/include/touchgfx/Screen.hpp:154:18:virtual void touchgfx::Screen::handleKeyEvent(uint8_t)	1
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen8_screen/Screen8View.cpp:16:6:virtual void Screen8View::tearDownScreen()	1
+../../CM7/../../CM7/TouchGFX/gui/include/gui/screen8_screen/Screen8View.hpp:11:13:Screen8View::~Screen8View()	1
+../../CM7/../../CM7/TouchGFX/gui/include/gui/screen8_screen/Screen8View.hpp:11:13:virtual Screen8View::~Screen8View()	1
+../../CM7/../../CM7/Middlewares/ST/touchgfx/framework/include/touchgfx/widgets/canvas/CWRUtil.hpp:828:15:static touchgfx::CWRUtil::Q5 touchgfx::CWRUtil::muldiv_toQ5(int32_t, int32_t, int32_t)	2
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen8_screen/Screen8View.cpp:3:1:Screen8View::Screen8View()	1
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen8_screen/Screen8View.cpp:11:6:virtual void Screen8View::setupScreen()	1
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen8_screen/Screen8View.cpp:70:6:void Screen8View::updateInfoWidgetPosition()	7
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen8_screen/Screen8View.cpp:21:6:virtual void Screen8View::addLpgDataToGraphs(float)	1
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen8_screen/Screen8View.cpp:32:6:virtual void Screen8View::addCoDataToGraphs(float)	1
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen8_screen/Screen8View.cpp:44:6:virtual void Screen8View::addSmokeDataToGraphs(float)	1
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen8_screen/Screen8View.cpp:56:6:virtual void Screen8View::Click_graph(touchgfx::AbstractDataGraph::GraphClickEvent)	2
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen8_screen/Screen8View.cpp:64:6:virtual void Screen8View::drag_graph(touchgfx::AbstractDataGraph::GraphDragEvent)	1

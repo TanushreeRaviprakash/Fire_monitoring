@@ -1,0 +1,17 @@
+../Core/Src/external_flash_memory.c:113:14:EFM_SPIx_WriteRead	24	static
+../Core/Src/external_flash_memory.c:128:7:EFM_WriteReadByte	104	static
+../Core/Src/external_flash_memory.c:138:6:EFM_initialize	16	static
+../Core/Src/external_flash_memory.c:181:8:EFM_ReadID	16	static
+../Core/Src/external_flash_memory.c:202:7:EFM_Byte_Read	24	static
+../Core/Src/external_flash_memory.c:220:6:EFM_Disable_Write_Protected	16	static
+../Core/Src/external_flash_memory.c:269:7:EFM_ReadStatus	16	static
+../Core/Src/external_flash_memory.c:287:6:EFM_Byte_Write	16	static
+../Core/Src/external_flash_memory.c:314:8:EFM_Buffer_Read	40	static
+../Core/Src/external_flash_memory.c:338:6:EFM_Buffer_Write	40	static
+../Core/Src/external_flash_memory.c:388:6:EFM_WriteEnable	16	static
+../Core/Src/external_flash_memory.c:412:6:EFM_SectorErase	24	static
+../Core/Src/external_flash_memory.c:437:6:EFM_FullChipErase	8	static
+../Core/Src/external_flash_memory.c:462:6:EFM_Application_Erase	16	static
+../Core/Src/external_flash_memory.c:480:6:APP_Serial_Debug	112	static
+../Core/Src/external_flash_memory.c:497:6:EFM_OTA_Testing_Fun	1064	static
+../Core/Src/external_flash_memory.c:535:6:EFM_UNlock_Flash	16	static

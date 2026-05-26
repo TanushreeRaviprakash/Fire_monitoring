@@ -1,0 +1,14 @@
+external_flash_memory.c:94:14:EFM_SPIx_WriteRead	2
+external_flash_memory.c:111:7:EFM_WriteReadByte	1
+external_flash_memory.c:121:6:EFM_initialize	4
+external_flash_memory.c:165:8:EFM_ReadID	1
+external_flash_memory.c:190:7:EFM_Byte_Read	1
+external_flash_memory.c:210:6:EFM_Disable_Write_Protected	4
+external_flash_memory.c:265:7:EFM_ReadStatus	1
+external_flash_memory.c:285:6:EFM_Byte_Write	2
+external_flash_memory.c:315:8:EFM_Buffer_Read	2
+external_flash_memory.c:343:6:EFM_Buffer_Write	5
+external_flash_memory.c:401:6:EFM_WriteEnable	2
+external_flash_memory.c:429:6:EFM_SectorErase	2
+external_flash_memory.c:458:6:EFM_FullChipErase	2
+external_flash_memory.c:483:6:APP_Serial_Debug	1

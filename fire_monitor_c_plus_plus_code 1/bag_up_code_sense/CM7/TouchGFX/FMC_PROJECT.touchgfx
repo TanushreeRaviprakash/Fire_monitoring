@@ -1,0 +1,3738 @@
+{
+  "Application": {
+    "Screens": [
+      {
+        "Name": "Screen1",
+        "CanvasBufferSize": 12000,
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "X": -11,
+            "Width": 1024,
+            "Height": 600,
+            "RelativeFilename": "bg_image_01.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 185,
+            "Y": 44,
+            "Width": 430,
+            "Height": 32,
+            "TextId": "__SingleUse_BWI7",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 199,
+              "Green": 74,
+              "Blue": 74
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "CircleProgress",
+            "Name": "circleProgress1",
+            "X": 54,
+            "Y": 165,
+            "Width": 150,
+            "Height": 150,
+            "Color": {
+              "Red": 209,
+              "Green": 67,
+              "Blue": 67
+            },
+            "CenterX": 75.0,
+            "CenterY": 75.0,
+            "Radius": 65.0,
+            "LineWidth": 20.0,
+            "EndAngle": 360.0,
+            "CapPrecision": "Butt",
+            "FileNameBackground": "__generated\\alternate_theme_images_widgets_circleprogress_backgrounds_medium.png",
+            "ProgressRangeMax": 100,
+            "ProgressInitialValue": 60
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3",
+            "X": 65,
+            "Y": 115,
+            "Width": 128,
+            "Height": 24,
+            "TextId": "__SingleUse_B0IT",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 235,
+              "Green": 218,
+              "Blue": 218
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3_1",
+            "X": 370,
+            "Y": 115,
+            "Width": 60,
+            "Height": 24,
+            "TextId": "__SingleUse_7J56",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 235,
+              "Green": 218,
+              "Blue": 218
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea4",
+            "X": 630,
+            "Y": 115,
+            "Width": 38,
+            "Height": 24,
+            "TextId": "__SingleUse_D08S",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 235,
+              "Green": 223,
+              "Blue": 223
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Temp_value_text_area",
+            "X": 97,
+            "Y": 219,
+            "Width": 64,
+            "Height": 30,
+            "TextId": "__SingleUse_DHEJ",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 245,
+              "Green": 233,
+              "Blue": 233
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_YBSN",
+              "UseBuffer": true,
+              "BufferSize": 4
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea5",
+            "X": 46,
+            "Y": 350,
+            "Width": 167,
+            "Height": 24,
+            "TextId": "__SingleUse_UHM6",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 240,
+              "Green": 228,
+              "Blue": 228
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_3JES",
+              "UseBuffer": true,
+              "BufferSize": 4
+            }
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "flexButton1",
+            "Width": 78,
+            "Height": 74,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 78,
+                "Height": 74,
+                "LockToFlexButtonSize": true,
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "AnimatedImage",
+            "Name": "animatedImage1",
+            "X": 12,
+            "Y": 12,
+            "Width": 50,
+            "Height": 50,
+            "FileNameFirst": "icon_theme_images_navigation_menu_50_50_9496A8.svg.png",
+            "FileNameLast": "icon_theme_images_navigation_menu_50_50_0D0C0C.svg.png",
+            "UpdateTicksInterval": 10
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "flexButton2",
+            "X": 324,
+            "Y": 159,
+            "Width": 153,
+            "Height": 173,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 153,
+                "Height": 173,
+                "LockToFlexButtonSize": true,
+                "ColorReleased": {
+                  "Red": 252,
+                  "Green": 254,
+                  "Blue": 255
+                },
+                "ColorPressed": {
+                  "Red": 240,
+                  "Green": 244,
+                  "Blue": 245
+                },
+                "ColorBorderReleased": {
+                  "Red": 250,
+                  "Green": 250,
+                  "Blue": 250
+                },
+                "ColorBorderPressed": {
+                  "Red": 247,
+                  "Green": 249,
+                  "Blue": 250
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "flexButton2_1",
+            "X": 573,
+            "Y": 159,
+            "Width": 153,
+            "Height": 194,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 153,
+                "Height": 194,
+                "LockToFlexButtonSize": true,
+                "ColorReleased": {
+                  "Red": 252,
+                  "Green": 254,
+                  "Blue": 255
+                },
+                "ColorPressed": {
+                  "Red": 240,
+                  "Green": 244,
+                  "Blue": 245
+                },
+                "ColorBorderReleased": {
+                  "Red": 250,
+                  "Green": 250,
+                  "Blue": 250
+                },
+                "ColorBorderPressed": {
+                  "Red": 247,
+                  "Green": 249,
+                  "Blue": 250
+                }
+              }
+            ]
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea6",
+            "X": 339,
+            "Y": 353,
+            "Width": 123,
+            "Height": 19,
+            "TextId": "__SingleUse_H958",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 240,
+              "Green": 228,
+              "Blue": 228
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_C64W",
+              "UseBuffer": true,
+              "BufferSize": 4
+            }
+          },
+          {
+            "Type": "BoxProgress",
+            "Name": "LPG_Bar",
+            "X": 599,
+            "Y": 172,
+            "Width": 100,
+            "Height": 18,
+            "Color": {
+              "Red": 255
+            },
+            "Direction": "Right",
+            "FileNameBackground": "__generated\\alternate_theme_images_widgets_boxprogress_thick_tiny.png",
+            "IndicatorPositionWidth": 100,
+            "IndicatorPositionHeight": 18,
+            "ProgressRangeMax": 50,
+            "ProgressInitialValue": 20
+          },
+          {
+            "Type": "TextArea",
+            "Name": "LPG_Value",
+            "X": 590,
+            "Y": 201,
+            "Width": 119,
+            "Height": 18,
+            "TextId": "__SingleUse_HTE0",
+            "TextRotation": "0",
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_4EYB",
+              "UseBuffer": true,
+              "BufferSize": 15
+            }
+          },
+          {
+            "Type": "BoxProgress",
+            "Name": "CO_Bar",
+            "X": 599,
+            "Y": 231,
+            "Width": 100,
+            "Height": 18,
+            "Color": {
+              "Red": 255
+            },
+            "Direction": "Right",
+            "FileNameBackground": "__generated\\alternate_theme_images_widgets_boxprogress_thick_tiny.png",
+            "IndicatorPositionWidth": 100,
+            "IndicatorPositionHeight": 18,
+            "ProgressRangeMax": 50,
+            "ProgressInitialValue": 25
+          },
+          {
+            "Type": "TextArea",
+            "Name": "CO_Value",
+            "X": 593,
+            "Y": 265,
+            "Width": 112,
+            "Height": 18,
+            "TextId": "__SingleUse_ZI9C",
+            "TextRotation": "0",
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_0YIA",
+              "UseBuffer": true,
+              "BufferSize": 15
+            }
+          },
+          {
+            "Type": "BoxProgress",
+            "Name": "Smoke_bar",
+            "X": 599,
+            "Y": 291,
+            "Width": 100,
+            "Height": 18,
+            "Color": {
+              "Red": 255,
+              "Blue": 13
+            },
+            "Direction": "Right",
+            "FileNameBackground": "__generated\\alternate_theme_images_widgets_boxprogress_thick_tiny.png",
+            "IndicatorPositionWidth": 100,
+            "IndicatorPositionHeight": 18,
+            "ProgressRangeMax": 50,
+            "ProgressInitialValue": 30
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Smoke_Value",
+            "X": 578,
+            "Y": 319,
+            "Width": 142,
+            "Height": 18,
+            "TextId": "__SingleUse_JQ95",
+            "TextRotation": "0",
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_SDFP",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "BoxProgress",
+            "Name": "Flame_Bar",
+            "X": 350,
+            "Y": 301,
+            "Width": 100,
+            "Height": 18,
+            "Color": {
+              "Red": 255
+            },
+            "Direction": "Right",
+            "FileNameBackground": "__generated\\alternate_theme_images_widgets_boxprogress_thick_tiny.png",
+            "IndicatorPositionWidth": 100,
+            "IndicatorPositionHeight": 18,
+            "ProgressRangeMax": 100,
+            "ProgressInitialValue": 60
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "Fire_Full",
+            "X": 350,
+            "Y": 183,
+            "Width": 100,
+            "Height": 100,
+            "Visible": false,
+            "Filename": "f.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "Fire_Half",
+            "X": 350,
+            "Y": 181,
+            "Width": 100,
+            "Height": 100,
+            "Visible": false,
+            "Filename": "fi.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "Fire_Off",
+            "X": 350,
+            "Y": 183,
+            "Width": 100,
+            "Height": 100,
+            "Filename": "fire.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Date_val",
+            "X": 631,
+            "Y": 19,
+            "Width": 137,
+            "Height": 18,
+            "TextId": "__SingleUse_VMHU",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 242,
+              "Green": 235,
+              "Blue": 235
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_C4Q9",
+              "UseBuffer": true,
+              "BufferSize": 15
+            }
+          },
+          {
+            "Type": "ModalWindow",
+            "Name": "Buzzer_Save",
+            "Width": 800,
+            "Height": 480,
+            "Visible": false,
+            "FileName": "__generated\\alternate_theme_images_backgrounds_320x240_gradient_light.png",
+            "ModalX": 240,
+            "ModalY": 120,
+            "ModalWidth": 320,
+            "ModalHeight": 240,
+            "Alpha": 150,
+            "Components": [
+              {
+                "Type": "ScalableImage",
+                "Name": "tick",
+                "X": 110,
+                "Y": 20,
+                "Width": 100,
+                "Height": 100,
+                "Visible": false,
+                "Filename": "check.png",
+                "ScalingAlgorithm": "Nearest-neighbor"
+              },
+              {
+                "Type": "TextArea",
+                "Name": "buzzer_text",
+                "X": 74,
+                "Y": 139,
+                "Width": 170,
+                "Height": 24,
+                "Visible": false,
+                "TextId": "__SingleUse_24HH",
+                "TextRotation": "0",
+                "AutoSize": true
+              },
+              {
+                "Type": "ButtonWithLabel",
+                "Name": "Yes_buzzerbutton",
+                "X": 199,
+                "Y": 183,
+                "Width": 100,
+                "Height": 36,
+                "Visible": false,
+                "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_36_tiny_round_pressed.png",
+                "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_36_tiny_round_normal.png",
+                "TextId": "__SingleUse_PA8D",
+                "ReleasedColor": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                },
+                "PressedColor": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                },
+                "TextRotation": "0",
+                "Preset": "alternate_theme\\presets\\button\\regular\\height_36\\tiny_round_normal.json"
+              },
+              {
+                "Type": "ButtonWithLabel",
+                "Name": "No_buzzerbutton",
+                "X": 24,
+                "Y": 183,
+                "Width": 100,
+                "Height": 36,
+                "Visible": false,
+                "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_36_tiny_round_pressed.png",
+                "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_36_tiny_round_normal.png",
+                "TextId": "__SingleUse_1BZF",
+                "ReleasedColor": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                },
+                "PressedColor": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                },
+                "TextRotation": "0",
+                "Preset": "alternate_theme\\presets\\button\\regular\\height_36\\tiny_round_normal.json"
+              }
+            ]
+          },
+          {
+            "Type": "ModalWindow",
+            "Name": "Fire_PopUp",
+            "Width": 800,
+            "Height": 480,
+            "Visible": false,
+            "FileName": "__generated\\alternate_theme_images_backgrounds_320x240_gradient_light.png",
+            "ModalX": 240,
+            "ModalY": 120,
+            "ModalWidth": 320,
+            "ModalHeight": 240,
+            "Alpha": 150,
+            "Components": [
+              {
+                "Type": "ScalableImage",
+                "Name": "Warning",
+                "X": 110,
+                "Y": 20,
+                "Width": 100,
+                "Height": 100,
+                "Visible": false,
+                "Filename": "complain.png",
+                "ScalingAlgorithm": "Nearest-neighbor"
+              },
+              {
+                "Type": "TextArea",
+                "Name": "textArea2",
+                "X": 14,
+                "Y": 129,
+                "Width": 280,
+                "Height": 48,
+                "Visible": false,
+                "TextId": "__SingleUse_N85C",
+                "TextRotation": "0",
+                "AutoSize": true,
+                "Wildcard1": {
+                  "TextId": "__SingleUse_92UV",
+                  "UseBuffer": true,
+                  "BufferSize": 10
+                }
+              },
+              {
+                "Type": "ButtonWithLabel",
+                "Name": "Yes_firebutton",
+                "X": 199,
+                "Y": 183,
+                "Width": 100,
+                "Height": 36,
+                "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_36_tiny_round_pressed.png",
+                "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_36_tiny_round_normal.png",
+                "TextId": "__SingleUse_L3WW",
+                "ReleasedColor": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                },
+                "PressedColor": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                },
+                "TextRotation": "0",
+                "Preset": "alternate_theme\\presets\\button\\regular\\height_36\\tiny_round_normal.json"
+              },
+              {
+                "Type": "ButtonWithLabel",
+                "Name": "No_firebutton",
+                "X": 24,
+                "Y": 183,
+                "Width": 100,
+                "Height": 36,
+                "Visible": false,
+                "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_36_tiny_round_pressed.png",
+                "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_36_tiny_round_normal.png",
+                "TextId": "__SingleUse_0JMI",
+                "ReleasedColor": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                },
+                "PressedColor": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                },
+                "TextRotation": "0",
+                "Preset": "alternate_theme\\presets\\button\\regular\\height_36\\tiny_round_normal.json"
+              }
+            ]
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Time_val",
+            "X": 654,
+            "Y": 44,
+            "Width": 91,
+            "Height": 18,
+            "TextId": "__SingleUse_2C3Z",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 242,
+              "Green": 235,
+              "Blue": 235
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_7GMJ",
+              "UseBuffer": true,
+              "BufferSize": 15
+            }
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "BuzzerOff",
+            "X": 339,
+            "Y": 400,
+            "Width": 110,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_inactive.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_tiny_round_inactive.png",
+            "TextId": "__SingleUse_CPXD",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\tiny_round_inactive.json"
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction2",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "flexButton1"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionWipe",
+              "ScreenTransitionDirection": "South",
+              "ActionComponent": "Screen2"
+            }
+          },
+          {
+            "InteractionName": "Interaction3",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Yes_firebutton"
+            },
+            "Action": {
+              "Type": "ActionShow",
+              "ActionComponent": "Buzzer_Save"
+            }
+          },
+          {
+            "InteractionName": "Interaction4",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Yes_firebutton"
+            },
+            "Action": {
+              "Type": "ActionShow",
+              "ActionComponent": "buzzer_text"
+            }
+          },
+          {
+            "InteractionName": "Interaction5",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Yes_firebutton"
+            },
+            "Action": {
+              "Type": "ActionShow",
+              "ActionComponent": "No_buzzerbutton"
+            }
+          },
+          {
+            "InteractionName": "Interaction6",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Yes_firebutton"
+            },
+            "Action": {
+              "Type": "ActionShow",
+              "ActionComponent": "Yes_buzzerbutton"
+            }
+          },
+          {
+            "InteractionName": "Interaction7",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Yes_firebutton"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "Fire_PopUp"
+            }
+          },
+          {
+            "InteractionName": "Interaction8",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Yes_firebutton"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "textArea2"
+            }
+          },
+          {
+            "InteractionName": "Interaction9",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Yes_firebutton"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "No_firebutton"
+            }
+          },
+          {
+            "InteractionName": "Interaction10",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Yes_firebutton"
+            },
+            "Action": {
+              "Type": "ActionShow",
+              "ActionComponent": "tick"
+            }
+          },
+          {
+            "InteractionName": "Interaction11",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Yes_firebutton"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "Warning"
+            }
+          },
+          {
+            "InteractionName": "Interaction12",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "No_firebutton"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "Warning"
+            }
+          },
+          {
+            "InteractionName": "Interaction13",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "No_firebutton"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "Fire_PopUp"
+            }
+          },
+          {
+            "InteractionName": "Interaction14",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "No_firebutton"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "Yes_firebutton"
+            }
+          },
+          {
+            "InteractionName": "Interaction15",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Yes_buzzerbutton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "Buzzer_yesbutton"
+            }
+          },
+          {
+            "InteractionName": "Interaction16",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Yes_buzzerbutton"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "Buzzer_Save"
+            }
+          },
+          {
+            "InteractionName": "Interaction17",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Yes_buzzerbutton"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "buzzer_text"
+            }
+          },
+          {
+            "InteractionName": "Interaction18",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Yes_buzzerbutton"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "No_buzzerbutton"
+            }
+          },
+          {
+            "InteractionName": "Interaction19",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "No_buzzerbutton"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "Buzzer_Save"
+            }
+          },
+          {
+            "InteractionName": "Interaction20",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "No_buzzerbutton"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "buzzer_text"
+            }
+          },
+          {
+            "InteractionName": "Interaction21",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "No_buzzerbutton"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "Yes_buzzerbutton"
+            }
+          },
+          {
+            "InteractionName": "Interaction22",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Yes_firebutton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "Fire_yesclicked"
+            }
+          },
+          {
+            "InteractionName": "Interaction23",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "No_firebutton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "Fire_noclicked"
+            }
+          },
+          {
+            "InteractionName": "Interaction24",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "BuzzerOff"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "Buzzer_offclicked"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Screen2",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "GraPh",
+            "X": -62,
+            "Y": -28,
+            "Width": 1024,
+            "Height": 600,
+            "RelativeFilename": "bg_image_01.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 346,
+            "Y": 8,
+            "Width": 108,
+            "Height": 41,
+            "TextId": "__SingleUse_Z8MS",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 245,
+              "Green": 240,
+              "Blue": 240
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "AnimatedImage",
+            "Name": "animatedImage1",
+            "X": 16,
+            "Y": 14,
+            "Width": 50,
+            "Height": 50,
+            "FileNameFirst": "icon_theme_images_action_home_filled_50_50_9496A8.svg.png",
+            "FileNameLast": "icon_theme_images_action_home_filled_50_50_9496A8.svg.png",
+            "UpdateTicksInterval": 10,
+            "Clickable": true
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "flexButton1",
+            "Width": 83,
+            "Height": 78,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 83,
+                "Height": 78,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "SeTTings",
+            "X": 73,
+            "Y": 167,
+            "Width": 116,
+            "Height": 124,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 116,
+                "Height": 124,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 5,
+                  "Blue": 8
+                },
+                "ColorPressed": {
+                  "Green": 7,
+                  "Blue": 10
+                },
+                "ColorBorderReleased": {
+                  "Green": 5,
+                  "Blue": 10
+                },
+                "ColorBorderPressed": {
+                  "Green": 4,
+                  "Blue": 8
+                }
+              }
+            ]
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "Setto",
+            "X": 91,
+            "Y": 189,
+            "Width": 80,
+            "Height": 80,
+            "Filename": "settings.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Setter",
+            "X": 91,
+            "Y": 303,
+            "Width": 82,
+            "Height": 24,
+            "TextId": "__SingleUse_Q9T3",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 250,
+              "Green": 242,
+              "Blue": 242
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "back_2",
+            "X": 736,
+            "Y": 410,
+            "Width": 50,
+            "Height": 50,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 50,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "back_button",
+            "X": 736,
+            "Y": 410,
+            "Width": 50,
+            "Height": 50,
+            "Filename": "back-button.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "scalableImage1",
+            "X": 323,
+            "Y": 189,
+            "Width": 80,
+            "Height": 80,
+            "Filename": "graphy.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "Graphs",
+            "X": 305,
+            "Y": 167,
+            "Width": 116,
+            "Height": 124,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 116,
+                "Height": 124,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Gra",
+            "X": 327,
+            "Y": 303,
+            "Width": 72,
+            "Height": 24,
+            "TextId": "__SingleUse_4WIV",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 250,
+              "Green": 247,
+              "Blue": 247
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "history_button",
+            "X": 517,
+            "Y": 167,
+            "Width": 116,
+            "Height": 124,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 116,
+                "Height": 124,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "flexButton1"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionWipe",
+              "ScreenTransitionDirection": "North",
+              "ActionComponent": "Screen1"
+            }
+          },
+          {
+            "InteractionName": "Interaction2",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "SeTTings"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "East",
+              "ActionComponent": "Screen3"
+            }
+          },
+          {
+            "InteractionName": "Interaction3",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "back_2"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "West",
+              "ActionComponent": "Screen1"
+            }
+          },
+          {
+            "InteractionName": "Interaction4",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Graphs"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "East",
+              "ActionComponent": "Screen5"
+            }
+          },
+          {
+            "InteractionName": "Interaction5",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "history_button"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "East",
+              "ActionComponent": "Screen9"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Screen3",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "X": -62,
+            "Y": -28,
+            "Width": 1024,
+            "Height": 600,
+            "RelativeFilename": "bg_image_01.png"
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "Date_Time",
+            "X": 138,
+            "Y": 170,
+            "Width": 138,
+            "Height": 138,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 138,
+                "Height": 138,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Red": 223,
+                  "Green": 232,
+                  "Blue": 237
+                },
+                "ColorPressed": {
+                  "Red": 245,
+                  "Green": 251,
+                  "Blue": 252
+                },
+                "ColorBorderReleased": {
+                  "Red": 228,
+                  "Green": 236,
+                  "Blue": 245
+                },
+                "ColorBorderPressed": {
+                  "Red": 240,
+                  "Green": 244,
+                  "Blue": 247
+                }
+              }
+            ]
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "DatE_TimE",
+            "X": 173,
+            "Y": 199,
+            "Width": 80,
+            "Height": 80,
+            "Filename": "schedule.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "back_3",
+            "X": 736,
+            "Y": 410,
+            "Width": 50,
+            "Height": 50,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 50,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "back_button",
+            "X": 736,
+            "Y": 410,
+            "Width": 50,
+            "Height": 50,
+            "Filename": "back-button.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "DAT",
+            "X": 152,
+            "Y": 290,
+            "Width": 111,
+            "Height": 18,
+            "TextId": "__SingleUse_PHOJ",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 250,
+              "Green": 242,
+              "Blue": 242
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 302,
+            "Y": 10,
+            "Width": 206,
+            "Height": 41,
+            "TextId": "__SingleUse_T0ZS",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 247,
+              "Green": 240,
+              "Blue": 240
+            },
+            "AutoSize": true
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Date_Time"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "East",
+              "ActionComponent": "Screen4"
+            }
+          },
+          {
+            "InteractionName": "Interaction2",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "back_3"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "West",
+              "ActionComponent": "Screen2"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Screen4",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "X": -62,
+            "Y": -28,
+            "Width": 1024,
+            "Height": 600,
+            "RelativeFilename": "bg_image_01.png"
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorder1_1_1_1",
+            "X": 292,
+            "Y": 320,
+            "Width": 100,
+            "Height": 25,
+            "BorderColor": {
+              "Red": 199,
+              "Green": 183,
+              "Blue": 111
+            },
+            "BorderSize": 1,
+            "Alpha": 70
+          },
+          {
+            "Type": "ScrollWheel",
+            "Name": "Set_Year",
+            "X": 302,
+            "Y": 306,
+            "Width": 80,
+            "Height": 55,
+            "SelectedItemOffset": 15,
+            "UseSelectedStyle": true,
+            "SelectedItemTemplateName": "Time_Selector",
+            "IsCircular": true,
+            "ItemTemplateName": "Time_Scroller",
+            "NumberofItems": 99,
+            "InitialElement": 2,
+            "Easing": "Back",
+            "EasingOption": "Out",
+            "SwipeAcceleration": 1.0,
+            "DragAcceleration": 1.0,
+            "OverShootPercentage": 75
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorder1_1_1",
+            "X": 168,
+            "Y": 322,
+            "Width": 100,
+            "Height": 25,
+            "BorderColor": {
+              "Red": 199,
+              "Green": 183,
+              "Blue": 111
+            },
+            "BorderSize": 1,
+            "Alpha": 70
+          },
+          {
+            "Type": "ScrollWheel",
+            "Name": "Set_Month",
+            "X": 178,
+            "Y": 306,
+            "Width": 80,
+            "Height": 55,
+            "SelectedItemOffset": 19,
+            "UseSelectedStyle": true,
+            "SelectedItemTemplateName": "Time_Selector",
+            "IsCircular": true,
+            "ItemTemplateName": "Time_Scroller",
+            "NumberofItems": 13,
+            "Easing": "Back",
+            "EasingOption": "Out",
+            "SwipeAcceleration": 1.0,
+            "DragAcceleration": 1.0,
+            "OverShootPercentage": 75
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorder1_2",
+            "X": 58,
+            "Y": 320,
+            "Width": 100,
+            "Height": 25,
+            "BorderColor": {
+              "Red": 199,
+              "Green": 183,
+              "Blue": 111
+            },
+            "BorderSize": 1,
+            "Alpha": 70
+          },
+          {
+            "Type": "ScrollWheel",
+            "Name": "Set_Date",
+            "X": 66,
+            "Y": 306,
+            "Width": 80,
+            "Height": 55,
+            "SelectedItemOffset": 15,
+            "UseSelectedStyle": true,
+            "SelectedItemTemplateName": "Time_Selector",
+            "IsCircular": true,
+            "ItemTemplateName": "Time_Scroller",
+            "NumberofItems": 32,
+            "InitialElement": 2,
+            "Easing": "Back",
+            "EasingOption": "Out",
+            "SwipeAcceleration": 1.0,
+            "DragAcceleration": 1.0,
+            "OverShootPercentage": 75
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorder1_1",
+            "X": 170,
+            "Y": 157,
+            "Width": 100,
+            "Height": 25,
+            "BorderColor": {
+              "Red": 199,
+              "Green": 183,
+              "Blue": 111
+            },
+            "BorderSize": 1,
+            "Alpha": 70
+          },
+          {
+            "Type": "ScrollWheel",
+            "Name": "Set_Minutes",
+            "X": 178,
+            "Y": 141,
+            "Width": 80,
+            "Height": 55,
+            "SelectedItemOffset": 16,
+            "UseSelectedStyle": true,
+            "SelectedItemTemplateName": "Time_Selector",
+            "IsCircular": true,
+            "ItemTemplateName": "Time_Scroller",
+            "NumberofItems": 60,
+            "InitialElement": 5,
+            "Easing": "Back",
+            "EasingOption": "Out",
+            "SwipeAcceleration": 1.0,
+            "DragAcceleration": 1.0,
+            "OverShootPercentage": 75
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "back_4",
+            "X": 736,
+            "Y": 410,
+            "Width": 50,
+            "Height": 50,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 50,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "back_button",
+            "X": 736,
+            "Y": 410,
+            "Width": 50,
+            "Height": 50,
+            "Filename": "back-button.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 302,
+            "Y": 10,
+            "Width": 296,
+            "Height": 41,
+            "TextId": "__SingleUse_6ZVO",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 252,
+              "Green": 245,
+              "Blue": 245
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Hour",
+            "X": 82,
+            "Y": 216,
+            "Width": 49,
+            "Height": 24,
+            "TextId": "__SingleUse_RQ0P",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 250,
+              "Green": 242,
+              "Blue": 242
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Min",
+            "X": 184,
+            "Y": 216,
+            "Width": 68,
+            "Height": 24,
+            "TextId": "__SingleUse_P4JR",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 245,
+              "Green": 237,
+              "Blue": 237
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "DatE",
+            "X": 83,
+            "Y": 380,
+            "Width": 47,
+            "Height": 24,
+            "TextId": "__SingleUse_O0LI",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 245,
+              "Green": 237,
+              "Blue": 237
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "MonTh",
+            "X": 187,
+            "Y": 380,
+            "Width": 63,
+            "Height": 24,
+            "TextId": "__SingleUse_FNEK",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 247,
+              "Green": 245,
+              "Blue": 245
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "YeaR",
+            "X": 320,
+            "Y": 380,
+            "Width": 44,
+            "Height": 24,
+            "TextId": "__SingleUse_A18Y",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 247,
+              "Green": 240,
+              "Blue": 240
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "ScrollWheel",
+            "Name": "Set_Hours",
+            "X": 66,
+            "Y": 141,
+            "Width": 80,
+            "Height": 55,
+            "SelectedItemOffset": 16,
+            "UseSelectedStyle": true,
+            "SelectedItemTemplateName": "Time_Selector",
+            "IsCircular": true,
+            "ItemTemplateName": "Time_Scroller",
+            "NumberofItems": 24,
+            "InitialElement": 12,
+            "Easing": "Back",
+            "EasingOption": "Out",
+            "SwipeAcceleration": 1.0,
+            "DragAcceleration": 1.0,
+            "OverShootPercentage": 75
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorder1",
+            "X": 58,
+            "Y": 157,
+            "Width": 100,
+            "Height": 25,
+            "BorderColor": {
+              "Red": 199,
+              "Green": 183,
+              "Blue": 111
+            },
+            "BorderSize": 1,
+            "Alpha": 70
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "OK_button",
+            "X": 466,
+            "Y": 386,
+            "Width": 100,
+            "Height": 36,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_36_tiny_round_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_36_tiny_round_normal.png",
+            "TextId": "__SingleUse_BRDT",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_36\\tiny_round_normal.json"
+          },
+          {
+            "Type": "ModalWindow",
+            "Name": "Save_Changes",
+            "Width": 800,
+            "Height": 480,
+            "Visible": false,
+            "FileName": "__generated\\alternate_theme_images_backgrounds_320x240_gradient_light.png",
+            "ModalX": 240,
+            "ModalY": 120,
+            "ModalWidth": 320,
+            "ModalHeight": 240,
+            "Alpha": 150,
+            "Components": [
+              {
+                "Type": "ScalableImage",
+                "Name": "Warning",
+                "X": 110,
+                "Y": 20,
+                "Width": 100,
+                "Height": 100,
+                "Visible": false,
+                "Filename": "complain.png",
+                "ScalingAlgorithm": "Nearest-neighbor"
+              },
+              {
+                "Type": "TextArea",
+                "Name": "textArea2",
+                "X": 83,
+                "Y": 140,
+                "Width": 154,
+                "Height": 24,
+                "Visible": false,
+                "TextId": "__SingleUse_D28I",
+                "TextRotation": "0",
+                "AutoSize": true
+              },
+              {
+                "Type": "ButtonWithLabel",
+                "Name": "Yes_button",
+                "X": 199,
+                "Y": 183,
+                "Width": 100,
+                "Height": 36,
+                "Visible": false,
+                "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_36_tiny_round_pressed.png",
+                "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_36_tiny_round_normal.png",
+                "TextId": "__SingleUse_YGPF",
+                "ReleasedColor": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                },
+                "PressedColor": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                },
+                "TextRotation": "0",
+                "Preset": "alternate_theme\\presets\\button\\regular\\height_36\\tiny_round_normal.json"
+              },
+              {
+                "Type": "ButtonWithLabel",
+                "Name": "No_button",
+                "X": 24,
+                "Y": 183,
+                "Width": 100,
+                "Height": 36,
+                "Visible": false,
+                "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_36_tiny_round_pressed.png",
+                "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_36_tiny_round_normal.png",
+                "TextId": "__SingleUse_I9LU",
+                "ReleasedColor": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                },
+                "PressedColor": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                },
+                "TextRotation": "0",
+                "Preset": "alternate_theme\\presets\\button\\regular\\height_36\\tiny_round_normal.json"
+              }
+            ]
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "back_4"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "West",
+              "ActionComponent": "Screen3"
+            }
+          },
+          {
+            "InteractionName": "Interaction2",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "OK_button"
+            },
+            "Action": {
+              "Type": "ActionShow",
+              "ActionComponent": "Save_Changes"
+            }
+          },
+          {
+            "InteractionName": "Interaction3",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "OK_button"
+            },
+            "Action": {
+              "Type": "ActionShow",
+              "ActionComponent": "Warning"
+            }
+          },
+          {
+            "InteractionName": "Interaction4",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "OK_button"
+            },
+            "Action": {
+              "Type": "ActionShow",
+              "ActionComponent": "textArea2"
+            }
+          },
+          {
+            "InteractionName": "Interaction5",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "OK_button"
+            },
+            "Action": {
+              "Type": "ActionShow",
+              "ActionComponent": "Yes_button"
+            }
+          },
+          {
+            "InteractionName": "Interaction6",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "OK_button"
+            },
+            "Action": {
+              "Type": "ActionShow",
+              "ActionComponent": "No_button"
+            }
+          },
+          {
+            "InteractionName": "Interaction7",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Yes_button"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "No_button"
+            }
+          },
+          {
+            "InteractionName": "Interaction8",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Yes_button"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "textArea2"
+            }
+          },
+          {
+            "InteractionName": "Interaction9",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Yes_button"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "Warning"
+            }
+          },
+          {
+            "InteractionName": "Interaction10",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Yes_button"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "Save_Changes"
+            }
+          },
+          {
+            "InteractionName": "Interaction11",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "No_button"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "Yes_button"
+            }
+          },
+          {
+            "InteractionName": "Interaction12",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "No_button"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "textArea2"
+            }
+          },
+          {
+            "InteractionName": "Interaction13",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "No_button"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "Warning"
+            }
+          },
+          {
+            "InteractionName": "Interaction14",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "No_button"
+            },
+            "Action": {
+              "Type": "ActionHide",
+              "ActionComponent": "Save_Changes"
+            }
+          },
+          {
+            "InteractionName": "Interaction15",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Yes_button"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "YesClicked"
+            }
+          },
+          {
+            "InteractionName": "Interaction16",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "No_button"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "NoClicked"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Screen5",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "X": -62,
+            "Y": -28,
+            "Width": 1024,
+            "Height": 600,
+            "RelativeFilename": "bg_image_01.png"
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "Gali",
+            "X": 627,
+            "Y": 199,
+            "Width": 80,
+            "Height": 80,
+            "Filename": "smokee.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Tempp",
+            "X": 386,
+            "Y": 290,
+            "Width": 83,
+            "Height": 18,
+            "TextId": "__SingleUse_NCYS",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 250,
+              "Green": 242,
+              "Blue": 242
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "smokke",
+            "X": 641,
+            "Y": 290,
+            "Width": 52,
+            "Height": 18,
+            "TextId": "__SingleUse_MYGR",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 250,
+              "Green": 242,
+              "Blue": 242
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "Temp_Hum",
+            "X": 350,
+            "Y": 170,
+            "Width": 138,
+            "Height": 138,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 138,
+                "Height": 138,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Red": 223,
+                  "Green": 232,
+                  "Blue": 237
+                },
+                "ColorPressed": {
+                  "Red": 245,
+                  "Green": 251,
+                  "Blue": 252
+                },
+                "ColorBorderReleased": {
+                  "Red": 228,
+                  "Green": 236,
+                  "Blue": 245
+                },
+                "ColorBorderPressed": {
+                  "Red": 240,
+                  "Green": 244,
+                  "Blue": 247
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "Smokke",
+            "X": 598,
+            "Y": 170,
+            "Width": 138,
+            "Height": 138,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 138,
+                "Height": 138,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Red": 223,
+                  "Green": 232,
+                  "Blue": 237
+                },
+                "ColorPressed": {
+                  "Red": 245,
+                  "Green": 251,
+                  "Blue": 252
+                },
+                "ColorBorderReleased": {
+                  "Red": 228,
+                  "Green": 236,
+                  "Blue": 245
+                },
+                "ColorBorderPressed": {
+                  "Red": 240,
+                  "Green": 244,
+                  "Blue": 247
+                }
+              }
+            ]
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "Fire",
+            "X": 138,
+            "Y": 170,
+            "Width": 138,
+            "Height": 138,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 138,
+                "Height": 138,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Red": 223,
+                  "Green": 232,
+                  "Blue": 237
+                },
+                "ColorPressed": {
+                  "Red": 245,
+                  "Green": 251,
+                  "Blue": 252
+                },
+                "ColorBorderReleased": {
+                  "Red": 228,
+                  "Green": 236,
+                  "Blue": 245
+                },
+                "ColorBorderPressed": {
+                  "Red": 240,
+                  "Green": 244,
+                  "Blue": 247
+                }
+              }
+            ]
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "Benki",
+            "X": 173,
+            "Y": 199,
+            "Width": 80,
+            "Height": 80,
+            "Filename": "fiire.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "Malle",
+            "X": 379,
+            "Y": 199,
+            "Width": 80,
+            "Height": 80,
+            "Filename": "humidity-sensor.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "back_graph",
+            "X": 736,
+            "Y": 410,
+            "Width": 50,
+            "Height": 50,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 50,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "back_4",
+            "X": 736,
+            "Y": 410,
+            "Width": 50,
+            "Height": 50,
+            "Filename": "back-button.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Fllame",
+            "X": 184,
+            "Y": 290,
+            "Width": 46,
+            "Height": 18,
+            "TextId": "__SingleUse_04YH",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 250,
+              "Green": 242,
+              "Blue": 242
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 302,
+            "Y": 10,
+            "Width": 167,
+            "Height": 41,
+            "TextId": "__SingleUse_XBP4",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 247,
+              "Green": 240,
+              "Blue": 240
+            },
+            "AutoSize": true
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Fire"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "East",
+              "ActionComponent": "Screen6"
+            }
+          },
+          {
+            "InteractionName": "Interaction2",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Temp_Hum"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "West",
+              "ActionComponent": "Screen7"
+            }
+          },
+          {
+            "InteractionName": "Interaction4",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "back_graph"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "North",
+              "ActionComponent": "Screen2"
+            }
+          },
+          {
+            "InteractionName": "Interaction5",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "Smokke"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "South",
+              "ActionComponent": "Screen8"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Screen6",
+        "CanvasBufferSize": 12000,
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "X": -62,
+            "Y": -28,
+            "Width": 1024,
+            "Height": 600,
+            "RelativeFilename": "bg_image_01.png"
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "back_benki",
+            "X": 736,
+            "Y": 410,
+            "Width": 50,
+            "Height": 50,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 50,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "back_button",
+            "X": 736,
+            "Y": 410,
+            "Width": 50,
+            "Height": 50,
+            "Filename": "back-button.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 302,
+            "Y": 10,
+            "Width": 131,
+            "Height": 41,
+            "TextId": "__SingleUse_EKR4",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 247,
+              "Green": 240,
+              "Blue": 240
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "DynamicGraph",
+            "Name": "Flame_on",
+            "X": 161,
+            "Y": 142,
+            "Width": 450,
+            "Height": 240,
+            "DataSeed": -576034242,
+            "NumberOfValues": 100,
+            "MaxY": 100.0,
+            "Precision": "1",
+            "LastIndex": 99,
+            "XAxisScale": 1.0,
+            "InsertRandomValues": true,
+            "LabelSizeTop": 12,
+            "LabelSizeBottom": 14,
+            "LabelSizeLeft": 16,
+            "PaddingLeft": 10,
+            "GraphType": "GraphScroll",
+            "GraphDrawers": [
+              {
+                "Type": "LineDrawer",
+                "LineWidth": 2,
+                "FileNameImage": "",
+                "Color": {
+                  "Red": 20,
+                  "Green": 151,
+                  "Blue": 197
+                }
+              }
+            ],
+            "XAxisLabel": {
+              "Type": "GraphLabel",
+              "Interval": 10.0,
+              "DecimalSeparator": "Point",
+              "TextColor": {
+                "Red": 20,
+                "Green": 151,
+                "Blue": 197
+              },
+              "TextId": "__SingleUse_XMR2",
+              "TextRotation": "0",
+              "Position": "Bottom"
+            },
+            "YAxisLabel": {
+              "Type": "GraphLabel",
+              "Interval": 10.0,
+              "DecimalSeparator": "Point",
+              "TextColor": {
+                "Red": 20,
+                "Green": 151,
+                "Blue": 197
+              },
+              "TextId": "__SingleUse_N0KO",
+              "TextRotation": "0",
+              "Position": "Left"
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea2",
+            "X": 345,
+            "Y": 392,
+            "Width": 83,
+            "Height": 18,
+            "TextId": "__SingleUse_ME42",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 250,
+              "Green": 240,
+              "Blue": 240
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3",
+            "X": 113,
+            "Y": 208,
+            "Width": 30,
+            "Height": 108,
+            "TextId": "__SingleUse_UYNY",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 250,
+              "Green": 235,
+              "Blue": 235
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "CustomContainerInstance",
+            "Name": "info_select1",
+            "X": 238,
+            "Y": 129,
+            "Width": 80,
+            "Height": 27,
+            "CustomContainerDefinitionName": "info_select"
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "past_1",
+            "X": 161,
+            "Y": 60,
+            "Width": 100,
+            "Height": 36,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_36_tiny_round_disabled.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_36_tiny_round_disabled.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_wysiwyg_50_50_E8F6FB.svg.png",
+            "IconX": 25,
+            "IconY": -7,
+            "IconHeight": 50,
+            "IconWidth": 50,
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_36\\tiny_round_disabled.json"
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "current_val",
+            "X": 278,
+            "Y": 60,
+            "Width": 100,
+            "Height": 36,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_36_tiny_round_disabled.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_36_tiny_round_disabled.png",
+            "IconPressed": "__generated\\icon_theme_images_action_done_50_50_E8F6FB.svg.png",
+            "IconReleased": "__generated\\icon_theme_images_action_3d_rotation_50_50_E8F6FB.svg.png",
+            "IconX": 25,
+            "IconY": -7,
+            "IconHeight": 50,
+            "IconWidth": 50,
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_36\\tiny_round_disabled.json"
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "back_benki"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "West",
+              "ActionComponent": "Screen5"
+            }
+          },
+          {
+            "InteractionName": "Interaction2",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerGraphClicked",
+              "TriggerComponent": "Flame_on"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "Flame_onClicked"
+            }
+          },
+          {
+            "InteractionName": "Interaction3",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerGraphDragged",
+              "TriggerComponent": "Flame_on"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "Flame_onDragged"
+            }
+          },
+          {
+            "InteractionName": "Interaction4",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "past_1"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "past_clicked"
+            }
+          },
+          {
+            "InteractionName": "Interaction5",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "current_val"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "present_clicked"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Screen7",
+        "CanvasBufferSize": 12000,
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "X": -62,
+            "Y": -28,
+            "Width": 1024,
+            "Height": 600,
+            "RelativeFilename": "bg_image_01.png"
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "scalableImage1_1",
+            "X": 611,
+            "Y": 139,
+            "Width": 33,
+            "Height": 27,
+            "Filename": "red.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "back_benki",
+            "X": 736,
+            "Y": 410,
+            "Width": 50,
+            "Height": 50,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 50,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "back_button",
+            "X": 736,
+            "Y": 410,
+            "Width": 50,
+            "Height": 50,
+            "Filename": "back-button.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 276,
+            "Y": 16,
+            "Width": 249,
+            "Height": 41,
+            "TextId": "__SingleUse_6GDQ",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 247,
+              "Green": 240,
+              "Blue": 240
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "DynamicGraph",
+            "Name": "humi_dex",
+            "X": 161,
+            "Y": 139,
+            "Width": 450,
+            "Height": 240,
+            "DataSeed": -576034242,
+            "NumberOfValues": 100,
+            "MaxY": 100.0,
+            "Precision": "1",
+            "LastIndex": 99,
+            "XAxisScale": 1.0,
+            "InsertRandomValues": true,
+            "LabelSizeTop": 12,
+            "LabelSizeBottom": 14,
+            "LabelSizeLeft": 16,
+            "PaddingLeft": 10,
+            "GraphType": "GraphScroll",
+            "GraphDrawers": [
+              {
+                "Type": "LineDrawer",
+                "LineWidth": 2,
+                "FileNameImage": "",
+                "Color": {
+                  "Red": 20,
+                  "Green": 151,
+                  "Blue": 197
+                }
+              }
+            ]
+          },
+          {
+            "Type": "DynamicGraph",
+            "Name": "temp_index",
+            "X": 161,
+            "Y": 139,
+            "Width": 450,
+            "Height": 240,
+            "DataSeed": -576034242,
+            "NumberOfValues": 100,
+            "MaxY": 100.0,
+            "Precision": "1",
+            "LastIndex": 99,
+            "XAxisScale": 1.0,
+            "InsertRandomValues": true,
+            "Alpha": 177,
+            "LabelSizeTop": 12,
+            "LabelSizeBottom": 14,
+            "LabelSizeLeft": 16,
+            "PaddingLeft": 10,
+            "GraphType": "GraphScroll",
+            "GraphDrawers": [
+              {
+                "Type": "LineDrawer",
+                "LineWidth": 2,
+                "FileNameImage": "",
+                "Color": {
+                  "Red": 20,
+                  "Green": 151,
+                  "Blue": 197
+                }
+              }
+            ],
+            "XAxisLabel": {
+              "Type": "GraphLabel",
+              "Interval": 10.0,
+              "DecimalSeparator": "Point",
+              "TextColor": {
+                "Red": 20,
+                "Green": 151,
+                "Blue": 197
+              },
+              "TextId": "__SingleUse_JKSJ",
+              "TextRotation": "0",
+              "Position": "Bottom"
+            },
+            "YAxisLabel": {
+              "Type": "GraphLabel",
+              "Interval": 10.0,
+              "DecimalSeparator": "Point",
+              "TextColor": {
+                "Red": 20,
+                "Green": 151,
+                "Blue": 197
+              },
+              "TextId": "__SingleUse_Q3TN",
+              "TextRotation": "0",
+              "Position": "Left"
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea2",
+            "X": 359,
+            "Y": 392,
+            "Width": 83,
+            "Height": 18,
+            "TextId": "__SingleUse_6SQ5",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 250,
+              "Green": 240,
+              "Blue": 240
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "scalableImage1",
+            "X": 611,
+            "Y": 92,
+            "Width": 33,
+            "Height": 27,
+            "Filename": "orange.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3",
+            "X": 658,
+            "Y": 93,
+            "Width": 128,
+            "Height": 24,
+            "TextId": "__SingleUse_V1CQ",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 247,
+              "Green": 240,
+              "Blue": 240
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3_1",
+            "X": 658,
+            "Y": 140,
+            "Width": 89,
+            "Height": 24,
+            "TextId": "__SingleUse_2TF5",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 247,
+              "Green": 240,
+              "Blue": 240
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "CustomContainerInstance",
+            "Name": "info_select_temp1",
+            "X": 236,
+            "Y": 125,
+            "Width": 96,
+            "Height": 27,
+            "CustomContainerDefinitionName": "info_select_temp"
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "back_benki"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "West",
+              "ActionComponent": "Screen5"
+            }
+          },
+          {
+            "InteractionName": "Interaction2",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerGraphClicked",
+              "TriggerComponent": "temp_index"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "graph_clicked"
+            }
+          },
+          {
+            "InteractionName": "Interaction3",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerGraphDragged",
+              "TriggerComponent": "temp_index"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "graph_dragged"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Screen8",
+        "CanvasBufferSize": 12000,
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "X": -62,
+            "Y": -28,
+            "Width": 1024,
+            "Height": 600,
+            "RelativeFilename": "bg_image_01.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3_1",
+            "X": 658,
+            "Y": 70,
+            "Width": 39,
+            "Height": 24,
+            "TextId": "__SingleUse_KKZ0",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 247,
+              "Green": 240,
+              "Blue": 240
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3_2",
+            "X": 658,
+            "Y": 162,
+            "Width": 69,
+            "Height": 24,
+            "TextId": "__SingleUse_KQQR",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 247,
+              "Green": 240,
+              "Blue": 240
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "scalableImage1_1",
+            "X": 611,
+            "Y": 69,
+            "Width": 33,
+            "Height": 27,
+            "Filename": "red.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "scalableImage1_2",
+            "X": 611,
+            "Y": 112,
+            "Width": 33,
+            "Height": 27,
+            "Filename": "green.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3",
+            "X": 658,
+            "Y": 113,
+            "Width": 30,
+            "Height": 24,
+            "TextId": "__SingleUse_JW4R",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 247,
+              "Green": 240,
+              "Blue": 240
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "scalableImage1",
+            "X": 611,
+            "Y": 161,
+            "Width": 33,
+            "Height": 27,
+            "Filename": "blue.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "back_benki",
+            "X": 736,
+            "Y": 410,
+            "Width": 50,
+            "Height": 50,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 50,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "back_button",
+            "X": 736,
+            "Y": 410,
+            "Width": 50,
+            "Height": 50,
+            "Filename": "back-button.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 276,
+            "Y": 16,
+            "Width": 289,
+            "Height": 41,
+            "TextId": "__SingleUse_HZ6N",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 247,
+              "Green": 240,
+              "Blue": 240
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "DynamicGraph",
+            "Name": "smoke_index",
+            "X": 161,
+            "Y": 139,
+            "Width": 450,
+            "Height": 240,
+            "DataSeed": -576034242,
+            "NumberOfValues": 100,
+            "MaxY": 100.0,
+            "Precision": "1",
+            "LastIndex": 99,
+            "XAxisScale": 1.0,
+            "InsertRandomValues": true,
+            "LabelSizeTop": 12,
+            "LabelSizeBottom": 14,
+            "LabelSizeLeft": 16,
+            "PaddingLeft": 10,
+            "GraphType": "GraphScroll",
+            "GraphDrawers": [
+              {
+                "Type": "LineDrawer",
+                "LineWidth": 2,
+                "FileNameImage": "",
+                "Color": {
+                  "Red": 20,
+                  "Green": 151,
+                  "Blue": 197
+                }
+              }
+            ]
+          },
+          {
+            "Type": "DynamicGraph",
+            "Name": "co_index",
+            "X": 161,
+            "Y": 139,
+            "Width": 450,
+            "Height": 240,
+            "DataSeed": -576034242,
+            "NumberOfValues": 100,
+            "MaxY": 100.0,
+            "Precision": "1",
+            "LastIndex": 99,
+            "XAxisScale": 1.0,
+            "InsertRandomValues": true,
+            "Alpha": 96,
+            "LabelSizeTop": 12,
+            "LabelSizeBottom": 14,
+            "LabelSizeLeft": 16,
+            "PaddingLeft": 10,
+            "GraphType": "GraphScroll",
+            "GraphDrawers": [
+              {
+                "Type": "LineDrawer",
+                "LineWidth": 2,
+                "FileNameImage": "",
+                "Color": {
+                  "Red": 20,
+                  "Green": 151,
+                  "Blue": 197
+                }
+              }
+            ]
+          },
+          {
+            "Type": "DynamicGraph",
+            "Name": "lpg_index",
+            "X": 161,
+            "Y": 139,
+            "Width": 450,
+            "Height": 240,
+            "DataSeed": -576034242,
+            "NumberOfValues": 100,
+            "MaxY": 100.0,
+            "Precision": "1",
+            "LastIndex": 99,
+            "XAxisScale": 1.0,
+            "InsertRandomValues": true,
+            "Alpha": 177,
+            "LabelSizeTop": 12,
+            "LabelSizeBottom": 14,
+            "LabelSizeLeft": 16,
+            "PaddingLeft": 10,
+            "GraphType": "GraphScroll",
+            "GraphDrawers": [
+              {
+                "Type": "LineDrawer",
+                "LineWidth": 2,
+                "FileNameImage": "",
+                "Color": {
+                  "Red": 20,
+                  "Green": 151,
+                  "Blue": 197
+                }
+              }
+            ],
+            "XAxisLabel": {
+              "Type": "GraphLabel",
+              "Interval": 10.0,
+              "DecimalSeparator": "Point",
+              "TextColor": {
+                "Red": 20,
+                "Green": 151,
+                "Blue": 197
+              },
+              "TextId": "__SingleUse_GZ6C",
+              "TextRotation": "0",
+              "Position": "Bottom"
+            },
+            "YAxisLabel": {
+              "Type": "GraphLabel",
+              "Interval": 10.0,
+              "DecimalSeparator": "Point",
+              "TextColor": {
+                "Red": 20,
+                "Green": 151,
+                "Blue": 197
+              },
+              "TextId": "__SingleUse_D7QV",
+              "TextRotation": "0",
+              "Position": "Left"
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea2",
+            "X": 359,
+            "Y": 392,
+            "Width": 83,
+            "Height": 18,
+            "TextId": "__SingleUse_KW2V",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 250,
+              "Green": 240,
+              "Blue": 240
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "CustomContainerInstance",
+            "Name": "info_select_smoke1",
+            "X": 242,
+            "Y": 124,
+            "Width": 80,
+            "Height": 27,
+            "CustomContainerDefinitionName": "info_select_smoke"
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "back_benki"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "West",
+              "ActionComponent": "Screen5"
+            }
+          },
+          {
+            "InteractionName": "Interaction2",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerGraphClicked",
+              "TriggerComponent": "lpg_index"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "Click_graph"
+            }
+          },
+          {
+            "InteractionName": "Interaction3",
+            "HasCompletedTrigger": true,
+            "Trigger": {
+              "Type": "TriggerGraphDragged",
+              "TriggerComponent": "lpg_index"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "drag_graph"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "Screen9",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "X": -62,
+            "Y": -28,
+            "Width": 1024,
+            "Height": 600,
+            "RelativeFilename": "bg_image_01.png"
+          },
+          {
+            "Type": "FlexButton",
+            "Name": "back_3",
+            "X": 736,
+            "Y": 410,
+            "Width": 50,
+            "Height": 50,
+            "Alpha": 0,
+            "ButtonTrigger": {
+              "Type": "ClickButtonTrigger"
+            },
+            "ButtonStyles": [
+              {
+                "Type": "BoxWithBorderButtonStyle",
+                "Width": 50,
+                "Height": 50,
+                "LockToFlexButtonSize": true,
+                "BorderSize": 5,
+                "ColorReleased": {
+                  "Green": 102,
+                  "Blue": 153
+                },
+                "ColorPressed": {
+                  "Green": 153,
+                  "Blue": 204
+                },
+                "ColorBorderReleased": {
+                  "Green": 51,
+                  "Blue": 102
+                },
+                "ColorBorderPressed": {
+                  "Red": 51,
+                  "Green": 102,
+                  "Blue": 153
+                }
+              }
+            ]
+          },
+          {
+            "Type": "ScalableImage",
+            "Name": "back_button",
+            "X": 736,
+            "Y": 410,
+            "Width": 50,
+            "Height": 50,
+            "Filename": "back-button.png",
+            "ScalingAlgorithm": "Nearest-neighbor"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "DAT",
+            "X": 188,
+            "Y": 296,
+            "Width": 75,
+            "Height": 18,
+            "TextId": "__SingleUse_7TTJ",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 250,
+              "Green": 242,
+              "Blue": 242
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 302,
+            "Y": 10,
+            "Width": 182,
+            "Height": 41,
+            "TextId": "__SingleUse_U3EQ",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 247,
+              "Green": 240,
+              "Blue": 240
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "QRCode",
+            "Name": "History",
+            "X": 168,
+            "Y": 164,
+            "Width": 114,
+            "Height": 114,
+            "QRVersion": 10,
+            "Scale": 2,
+            "Text": "To dare is to do",
+            "BackgroundColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            }
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction2",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "back_3"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "West",
+              "ActionComponent": "Screen2"
+            }
+          }
+        ]
+      }
+    ],
+    "CustomContainerDefinitions": [
+      {
+        "Name": "Time_Scroller",
+        "Width": 80,
+        "Height": 25,
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "box1",
+            "Width": 80,
+            "Height": 25,
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "Hour_Select",
+            "Y": 3,
+            "Width": 80,
+            "Height": 25,
+            "TextId": "__SingleUse_S0PO",
+            "TextRotation": "0",
+            "Wildcard1": {
+              "TextId": "__SingleUse_7Z5Q",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          }
+        ],
+        "Interactions": []
+      },
+      {
+        "Name": "Time_Selector",
+        "Width": 80,
+        "Height": 27,
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "box_time",
+            "Width": 80,
+            "Height": 27,
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "texTArea1",
+            "Width": 80,
+            "Height": 27,
+            "TextId": "__SingleUse_114B",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 10,
+              "Green": 14,
+              "Blue": 247
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_BCN8",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          }
+        ],
+        "Interactions": []
+      },
+      {
+        "Name": "info_select_temp",
+        "Width": 96,
+        "Height": 27,
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "box_time",
+            "Width": 96,
+            "Height": 27,
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "texTArea1",
+            "Width": 96,
+            "Height": 27,
+            "TextId": "__SingleUse_2ZHS",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 10,
+              "Green": 14,
+              "Blue": 247
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_1OK9",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          }
+        ],
+        "Interactions": []
+      },
+      {
+        "Name": "info_select_smoke",
+        "Width": 80,
+        "Height": 27,
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "box_time",
+            "Width": 80,
+            "Height": 27,
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "texTArea1",
+            "Width": 80,
+            "Height": 27,
+            "TextId": "__SingleUse_PNNY",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 10,
+              "Green": 14,
+              "Blue": 247
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_EH03",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          }
+        ],
+        "Interactions": []
+      },
+      {
+        "Name": "info_select",
+        "Width": 80,
+        "Height": 27,
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "box_time",
+            "Width": 80,
+            "Height": 27,
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "texTArea1",
+            "Width": 80,
+            "Height": 27,
+            "TextId": "__SingleUse_700X",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 10,
+              "Green": 14,
+              "Blue": 247
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_1C2L",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          }
+        ],
+        "Interactions": []
+      },
+      {
+        "Name": "CustomContainer1",
+        "Width": 250,
+        "Height": 250,
+        "Components": [],
+        "Interactions": []
+      }
+    ],
+    "Name": "FMC_PROJECT",
+    "Resolution": {
+      "Width": 800,
+      "Height": 480
+    },
+    "SelectedColorDepth": 24,
+    "StartupScreenName": "Screen1",
+    "SelectedStartupLanguage": "GB",
+    "TouchGfxPath": "../Middlewares/ST/touchgfx",
+    "UIPath": ".",
+    "AvailableColorDepths": [
+      24
+    ],
+    "AvailableLCDs": {
+      "16": "LCD16bpp",
+      "24": "LCD24bpp"
+    },
+    "AvailableSections": [
+      "ExtFlashSection",
+      "IntFlashSection"
+    ],
+    "AvailableResolutions": [
+      {
+        "Width": 800,
+        "Height": 480
+      }
+    ],
+    "PhysicalButtons": [],
+    "FrameworkFeatures": {
+      "LCD24bpp": {
+        "Id": "LCD24bpp",
+        "IsEnabled": true
+      }
+    },
+    "GenerateAssetsCommand": "make -f simulator/gcc/Makefile assets -j8",
+    "PostGenerateCommand": "touchgfx update_project --project-file=simulator/msvs/Application.vcxproj",
+    "PostGenerateTargetCommand": "touchgfx update_project",
+    "CompileSimulatorCommand": "make -f simulator/gcc/Makefile -j8",
+    "RunSimulatorCommand": "build\\bin\\simulator.exe",
+    "CompileTargetCommandOverride": "make -f ../../gcc/Makefile -j8",
+    "FlashTargetCommandOverride": "make -f ../../gcc/Makefile flash",
+    "FlashTargetIntCommandOverride": "make -f ../../gcc/Makefile intflash",
+    "LandscapeSkinX": 0,
+    "LandscapeSkinY": 0,
+    "PortraitSkinX": 0,
+    "PortraitSkinY": 0,
+    "DisplayOrientation": "Landscape",
+    "Family": "STM32H7",
+    "SubFamily": "STM32H747/757",
+    "Toolchain": "STM32CubeIDE",
+    "Platform": "m7",
+    "ProjectFile": "../../STM32H747I-DISCO.ioc",
+    "OptionalComponentsRoot": "../Middlewares/ST/touchgfx_components",
+    "OptionalComponents": [],
+    "AdditionalFeatures": [
+      "CWRVector",
+      "VectorFonts",
+      "Video"
+    ]
+  },
+  "Version": "4.25.0",
+  "CreatedBy": "4.25.0"
+}

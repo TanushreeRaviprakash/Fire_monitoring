@@ -1,0 +1,10 @@
+../Drivers/CMSIS/Include/core_cm4.h:1939:34:__NVIC_SystemReset	4	static,ignoring_inline_asm
+../Core/Src/gsm_application.c:111:6:GSM_App	8	static
+../Core/Src/gsm_application.c:733:6:GSM_Process_Message	168	static
+../Core/Src/gsm_application.c:813:6:GSM_SMS_Parser	456	static
+../Core/Src/gsm_application.c:860:6:GSM_QUEUE_PRINT	16	static
+../Core/Src/gsm_application.c:874:6:GSM_Reset_Timer	4	static
+../Core/Src/gsm_application.c:884:20:GSM_Check_Response	24	static
+../Core/Src/gsm_application.c:900:7:GSM_Get_Message_Count	32	static
+../Core/Src/gsm_application.c:920:6:GSM_Command	112	static
+../Core/Src/gsm_application.c:938:6:GSM_SendHex_Command	16	static

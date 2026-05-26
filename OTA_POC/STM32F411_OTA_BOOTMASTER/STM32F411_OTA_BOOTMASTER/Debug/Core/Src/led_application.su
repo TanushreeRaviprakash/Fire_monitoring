@@ -1,0 +1,5 @@
+../Core/Src/led_application.c:80:6:LED_App	8	static
+../Core/Src/led_application.c:269:19:LED_Check_State	4	static
+../Core/Src/led_application.c:320:6:LED_Bootloader_start	8	static
+../Core/Src/led_application.c:331:6:LED_reset_All_leds	8	static
+../Core/Src/led_application.c:341:6:LED_reset_ALL_States	8	static

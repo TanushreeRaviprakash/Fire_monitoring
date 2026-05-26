@@ -1,0 +1,2 @@
+../Core/Src/hmac_cryptographic_application.c:92:6:HCA_init	8	static
+../Core/Src/hmac_cryptographic_application.c:109:16:HCA_Firmware_Authentication	48	static

@@ -1,0 +1,16 @@
+../Core/Src/ota_settings_application.c:86:6:OTA_Read_Settings	8	static
+../Core/Src/ota_settings_application.c:111:6:OTA_Write_Settings	16	static
+../Core/Src/ota_settings_application.c:127:6:OTA_Write_Default_Settings	24	static
+../Core/Src/ota_settings_application.c:149:8:OTA_Get_Data_U32	24	static
+../Core/Src/ota_settings_application.c:201:7:OTA_Get_Data_U08	24	static
+../Core/Src/ota_settings_application.c:241:7:OTA_Get_Data_Char	32	static
+../Core/Src/ota_settings_application.c:329:6:OTA_Set_Data_char	16	static
+../Core/Src/ota_settings_application.c:371:6:OTA_Set_Data_U32	16	static
+../Core/Src/ota_settings_application.c:409:6:OTA_Set_Data_U08	16	static
+../Core/Src/ota_settings_application.c:437:6:OTA_Set_Hmac_Crypto_Key	16	static
+../Core/Src/ota_settings_application.c:450:8:OTA_Get_Hmac_Crypto_Key	8	static
+../Core/Src/ota_settings_application.c:475:8:OTA_Generate_CRC	24	static
+../Core/Src/ota_settings_application.c:505:6:OTA_Check_Settings_Packet	56	static
+../Core/Src/ota_settings_application.c:576:26:OTA_Check_PacketType	24	static
+../Core/Src/ota_settings_application.c:608:6:OTA_Serial_Command_Parser	16	static
+../Core/Src/ota_settings_application.c:649:7:tokenizer	32	static

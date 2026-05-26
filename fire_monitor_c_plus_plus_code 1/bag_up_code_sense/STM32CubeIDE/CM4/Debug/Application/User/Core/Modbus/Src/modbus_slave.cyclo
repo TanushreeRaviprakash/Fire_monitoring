@@ -1,0 +1,20 @@
+../Application/User/Core/Modbus/Src/modbus_slave.cpp:80:14:static ModbusSlave& ModbusSlave::getInstance()	3
+../Application/User/Core/Modbus/Src/modbus_slave.cpp:88:1:ModbusSlave::ModbusSlave()	1
+../Application/User/Core/Modbus/Src/modbus_slave.cpp:100:6:bool ModbusSlave::init()	1
+../Application/User/Core/Modbus/Src/modbus_slave.cpp:110:6:void ModbusSlave::onRxEvent(UART_HandleTypeDef*, uint16_t)	4
+../Application/User/Core/Modbus/Src/modbus_slave.cpp:139:6:void ModbusSlave::sendData(uint8_t*, int)	1
+../Application/User/Core/Modbus/Src/modbus_slave.cpp:154:6:void ModbusSlave::modbusException(uint8_t)	1
+../Application/User/Core/Modbus/Src/modbus_slave.cpp:165:9:uint8_t ModbusSlave::readHoldingRegs()	5
+../Application/User/Core/Modbus/Src/modbus_slave.cpp:200:9:uint8_t ModbusSlave::readHoldingRegs_1()	5
+../Application/User/Core/Modbus/Src/modbus_slave.cpp:236:6:void ModbusSlave::transmitRaw(const uint8_t*, size_t)	1
+../Application/User/Core/Modbus/Src/modbus_slave.cpp:246:10:static uint16_t ModbusSlave::crc16(uint8_t*, uint16_t)	2
+../Application/User/Core/Modbus/Src/modbus_slave.cpp:266:6:bool Modbus_Init_Wrapper()	1
+../Application/User/Core/Modbus/Src/modbus_slave.cpp:271:6:void HAL_UARTEx_RxEventCallback(UART_HandleTypeDef*, uint16_t)	1
+../Application/User/Core/Modbus/Src/modbus_slave.cpp:276:9:uint8_t Modbus_readHoldingRegs_Wrapper()	1
+../Application/User/Core/Modbus/Src/modbus_slave.cpp:280:9:uint8_t Modbus_readHoldingRegs_1_Wrapper()	1
+../Application/User/Core/Modbus/Src/modbus_slave.cpp:284:6:void Modbus_sendData_Wrapper(uint8_t*, int)	1
+../Application/User/Core/Modbus/Src/modbus_slave.cpp:294:14:uint8_t* Modbus_GetHoldingRegister(uint8_t)	1
+../Application/User/Core/Modbus/Src/modbus_slave.cpp:298:14:uint8_t* Modbus_GetHoldingRegister_1(uint8_t)	1
+../Application/User/Core/Modbus/Src/modbus_slave.cpp:302:14:uint8_t* Modbus_GetRxData()	1
+../Application/User/Core/Modbus/Src/modbus_slave.cpp:306:14:uint8_t* Modbus_GetTxData()	1
+../Application/User/Core/Modbus/Src/modbus_slave.cpp:310:10:void ModbusRx()	1

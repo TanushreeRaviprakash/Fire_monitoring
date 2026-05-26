@@ -1,0 +1,15 @@
+../../CM7/../../CM7/Middlewares/ST/touchgfx/framework/include/touchgfx/Screen.hpp:104:18:virtual void touchgfx::Screen::afterTransition()	1
+../../CM7/../../CM7/Middlewares/ST/touchgfx/framework/include/touchgfx/Screen.hpp:144:18:virtual void touchgfx::Screen::handleTickEvent()	1
+../../CM7/../../CM7/Middlewares/ST/touchgfx/framework/include/touchgfx/Screen.hpp:154:18:virtual void touchgfx::Screen::handleKeyEvent(uint8_t)	1
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen6_screen/Screen6View.cpp:27:6:virtual void Screen6View::tearDownScreen()	1
+../../CM7/../../CM7/TouchGFX/gui/include/gui/screen6_screen/Screen6View.hpp:11:13:Screen6View::~Screen6View()	1
+../../CM7/../../CM7/TouchGFX/gui/include/gui/screen6_screen/Screen6View.hpp:11:13:virtual Screen6View::~Screen6View()	1
+../../CM7/../../CM7/Middlewares/ST/touchgfx/framework/include/touchgfx/widgets/canvas/CWRUtil.hpp:828:15:static touchgfx::CWRUtil::Q5 touchgfx::CWRUtil::muldiv_toQ5(int32_t, int32_t, int32_t)	2
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen6_screen/Screen6View.cpp:12:1:Screen6View::Screen6View()	1
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen6_screen/Screen6View.cpp:17:6:virtual void Screen6View::setupScreen()	1
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen6_screen/Screen6View.cpp:65:6:void Screen6View::updateInfoWidgetPosition()	10
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen6_screen/Screen6View.cpp:49:6:virtual void Screen6View::Flame_onClicked(touchgfx::AbstractDataGraph::GraphClickEvent)	2
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen6_screen/Screen6View.cpp:58:6:virtual void Screen6View::Flame_onDragged(touchgfx::AbstractDataGraph::GraphDragEvent)	1
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen6_screen/Screen6View.cpp:119:6:virtual void Screen6View::addDataToGraphs(int)	3
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen6_screen/Screen6View.cpp:137:6:virtual void Screen6View::past_clicked()	2
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen6_screen/Screen6View.cpp:157:6:virtual void Screen6View::present_clicked()	2

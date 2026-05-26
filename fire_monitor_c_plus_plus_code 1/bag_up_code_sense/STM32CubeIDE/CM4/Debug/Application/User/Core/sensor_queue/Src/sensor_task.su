@@ -1,0 +1,2 @@
+../Application/User/Core/sensor_queue/Src/sensor_task.c:31:6:SensorDisplayTask	208	static
+../Application/User/Core/sensor_queue/Src/sensor_task.c:74:6:Sensor_Task	8	static

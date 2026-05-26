@@ -1,0 +1,9 @@
+D:/V&V/3_sensors_working_11-08-2025/CM7/Core/Src/main.c:933:13:TouchGFX_Task	8	static
+D:/V&V/3_sensors_working_11-08-2025/CM7/Core/Src/main.c:292:6:SystemClock_Config	128	static,ignoring_inline_asm
+D:/V&V/3_sensors_working_11-08-2025/CM7/Core/Src/main.c:355:6:PeriphCommonClock_Config	208	static,ignoring_inline_asm
+D:/V&V/3_sensors_working_11-08-2025/CM7/Core/Src/main.c:719:6:MX_USART1_UART_Init	8	static,ignoring_inline_asm
+D:/V&V/3_sensors_working_11-08-2025/CM7/Core/Src/main.c:139:5:main	264	static,ignoring_inline_asm
+D:/V&V/3_sensors_working_11-08-2025/CM7/Core/Src/main.c:909:6:led_blink_1	8	static
+D:/V&V/3_sensors_working_11-08-2025/CM7/Core/Src/main.c:916:6:led_blink_2	8	static
+D:/V&V/3_sensors_working_11-08-2025/CM7/Core/Src/main.c:1033:6:HAL_TIM_PeriodElapsedCallback	0	static
+D:/V&V/3_sensors_working_11-08-2025/CM7/Core/Src/main.c:1051:6:Error_Handler	0	static,ignoring_inline_asm

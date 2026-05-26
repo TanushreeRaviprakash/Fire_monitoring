@@ -1,0 +1,14 @@
+../../CM7/../../CM7/Middlewares/ST/touchgfx/framework/include/touchgfx/Screen.hpp:104:18:virtual void touchgfx::Screen::afterTransition()	0	static
+../../CM7/../../CM7/Middlewares/ST/touchgfx/framework/include/touchgfx/Screen.hpp:144:18:virtual void touchgfx::Screen::handleTickEvent()	0	static
+../../CM7/../../CM7/Middlewares/ST/touchgfx/framework/include/touchgfx/Screen.hpp:154:18:virtual void touchgfx::Screen::handleKeyEvent(uint8_t)	0	static
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen7_screen/Screen7View.cpp:19:6:virtual void Screen7View::tearDownScreen()	0	static
+../../CM7/../../CM7/TouchGFX/gui/include/gui/screen7_screen/Screen7View.hpp:11:13:Screen7View::~Screen7View()	8	static
+../../CM7/../../CM7/TouchGFX/gui/include/gui/screen7_screen/Screen7View.hpp:11:13:virtual Screen7View::~Screen7View()	8	static
+../../CM7/../../CM7/Middlewares/ST/touchgfx/framework/include/touchgfx/widgets/canvas/CWRUtil.hpp:828:15:static touchgfx::CWRUtil::Q5 touchgfx::CWRUtil::muldiv_toQ5(int32_t, int32_t, int32_t)	24	static
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen7_screen/Screen7View.cpp:4:1:Screen7View::Screen7View()	8	static
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen7_screen/Screen7View.cpp:11:6:virtual void Screen7View::setupScreen()	0	static
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen7_screen/Screen7View.cpp:52:6:void Screen7View::updateInfoWidgetPosition()	32	static
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen7_screen/Screen7View.cpp:24:6:virtual void Screen7View::addTempDataToGraphs(int)	8	static
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen7_screen/Screen7View.cpp:31:6:virtual void Screen7View::addHumiDataToGraphs(int)	8	static
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen7_screen/Screen7View.cpp:38:6:virtual void Screen7View::graph_clicked(touchgfx::AbstractDataGraph::GraphClickEvent)	8	static
+D:/Fire Monitoring/bag_up_code_sense/CM7/TouchGFX/gui/src/screen7_screen/Screen7View.cpp:46:6:virtual void Screen7View::graph_dragged(touchgfx::AbstractDataGraph::GraphDragEvent)	8	static

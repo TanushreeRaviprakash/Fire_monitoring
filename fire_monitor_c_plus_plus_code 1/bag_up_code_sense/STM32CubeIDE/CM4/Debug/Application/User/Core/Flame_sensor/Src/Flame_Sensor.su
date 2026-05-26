@@ -1,0 +1,7 @@
+D:/Fire Monitoring/bag_up_code_sense/STM32CubeIDE/CM4/Application/User/Core/Flame_sensor/Inc/Flame_Sensor.hpp:99:5:FlameSensor::FlameSensor()	16	static
+../Application/User/Core/Flame_sensor/Src/Flame_Sensor.cpp:44:14:static FlameSensor& FlameSensor::getInstance()	8	static
+../Application/User/Core/Flame_sensor/Src/Flame_Sensor.cpp:54:15:FlameStatus_t FlameSensor::init()	56	static
+../Application/User/Core/Flame_sensor/Src/Flame_Sensor.cpp:85:6:void FlameSensor::handleADCConversion()	16	static
+../Application/User/Core/Flame_sensor/Src/Flame_Sensor.cpp:100:6:static void FlameSensor::flameTask(void*)	24	static
+../Application/User/Core/Flame_sensor/Src/Flame_Sensor.cpp:173:6:void Handle_ADC1_Conversion()	8	static
+../Application/User/Core/Flame_sensor/Src/Flame_Sensor.cpp:181:15:FlameStatus_t Flame_Sensor_Task_Init()	8	static

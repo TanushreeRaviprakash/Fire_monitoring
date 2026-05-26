@@ -1,0 +1,16 @@
+../Application/User/Core/Buzzer_driver/buzzer.cpp:61:9:static Buzzer& Buzzer::getInstance()	4	static
+../Application/User/Core/Buzzer_driver/buzzer.cpp:69:6:void Buzzer::init()	40	static
+../Application/User/Core/Buzzer_driver/buzzer.cpp:89:6:void Buzzer::buzzer_on()	16	static
+../Application/User/Core/Buzzer_driver/buzzer.cpp:96:6:void Buzzer::buzzer_off()	16	static
+../Application/User/Core/Buzzer_driver/buzzer.cpp:105:6:void Buzzer::beep(uint32_t, uint32_t)	40	static
+../Application/User/Core/Buzzer_driver/buzzer.cpp:130:6:void Buzzer::lowWarning()	16	static
+../Application/User/Core/Buzzer_driver/buzzer.cpp:137:6:void Buzzer::mediumWarning()	16	static
+../Application/User/Core/Buzzer_driver/buzzer.cpp:144:6:void Buzzer::highWarning()	16	static
+../Application/User/Core/Buzzer_driver/buzzer.cpp:151:6:void Buzzer::stop()	16	static
+../Application/User/Core/Buzzer_driver/buzzer.cpp:163:6:static void Buzzer::buzzerTask(void*)	16	static
+../Application/User/Core/Buzzer_driver/buzzer.cpp:202:6:void Buzzer_Init()	8	static
+../Application/User/Core/Buzzer_driver/buzzer.cpp:209:6:void Buzzer_Beep(uint32_t, uint32_t)	16	static
+../Application/User/Core/Buzzer_driver/buzzer.cpp:216:6:void Buzzer_Low_Warning()	8	static
+../Application/User/Core/Buzzer_driver/buzzer.cpp:223:6:void Buzzer_Medium_Warning()	8	static
+../Application/User/Core/Buzzer_driver/buzzer.cpp:230:6:void Buzzer_High_Warning()	8	static
+../Application/User/Core/Buzzer_driver/buzzer.cpp:237:6:void buzzer_stop()	8	static

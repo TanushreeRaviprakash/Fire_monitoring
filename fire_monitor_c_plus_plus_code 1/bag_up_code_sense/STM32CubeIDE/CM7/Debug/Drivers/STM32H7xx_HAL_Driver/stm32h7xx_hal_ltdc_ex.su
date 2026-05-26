@@ -1,0 +1,2 @@
+D:/Fire Monitoring/bag_up_code_sense/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_ltdc_ex.c:70:19:HAL_LTDCEx_StructInitFromVideoConfig	0	static
+D:/Fire Monitoring/bag_up_code_sense/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_ltdc_ex.c:111:19:HAL_LTDCEx_StructInitFromAdaptedCommandConfig	0	static

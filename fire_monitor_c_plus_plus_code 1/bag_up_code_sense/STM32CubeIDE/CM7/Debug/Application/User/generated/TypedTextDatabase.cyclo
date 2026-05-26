@@ -1,0 +1,6 @@
+D:/V&V/3_sensors_working_11-08-2025/CM7/TouchGFX/generated/texts/src/TypedTextDatabase.cpp:121:43:const touchgfx::TypedText::TypedTextData* TypedTextDatabase::getInstance(touchgfx::LanguageId)	1
+D:/V&V/3_sensors_working_11-08-2025/CM7/TouchGFX/generated/texts/src/TypedTextDatabase.cpp:126:10:uint16_t TypedTextDatabase::getInstanceSize()	1
+D:/V&V/3_sensors_working_11-08-2025/CM7/TouchGFX/generated/texts/src/TypedTextDatabase.cpp:131:24:const touchgfx::Font** TypedTextDatabase::getFonts()	1
+D:/V&V/3_sensors_working_11-08-2025/CM7/TouchGFX/generated/texts/src/TypedTextDatabase.cpp:136:23:const touchgfx::Font* TypedTextDatabase::setFont(touchgfx::FontId, const touchgfx::Font*)	1
+D:/V&V/3_sensors_working_11-08-2025/CM7/TouchGFX/generated/texts/src/TypedTextDatabase.cpp:143:6:void TypedTextDatabase::resetFont(touchgfx::FontId)	10
+D:/V&V/3_sensors_working_11-08-2025/CM7/TouchGFX/generated/texts/src/TypedTextDatabase.cpp:176:1:cpp)	1

@@ -1,0 +1,4 @@
+../Device_Abstraction_Layer/Dual_Core_IPC/Src/cm4_dual_core_ipc.c:99:6:CDCI_Initialize_IPC	8	static
+../Device_Abstraction_Layer/Dual_Core_IPC/Src/cm4_dual_core_ipc.c:125:6:HAL_HSEM_FreeCallback	16	static
+../Device_Abstraction_Layer/Dual_Core_IPC/Src/cm4_dual_core_ipc.c:142:13:CDCI_Ipcc_Packet_State_Machine_Task_CM4	56	static
+../Device_Abstraction_Layer/Dual_Core_IPC/Src/cm4_dual_core_ipc.c:213:6:DEBUG_LOG	16	static

@@ -1,0 +1,11 @@
+../Core/Src/gsm_application.c:113:6:GSM_App	168	static
+../Core/Src/gsm_application.c:1199:20:GSM_OTA_File_Parser	1128	static
+../Core/Src/gsm_application.c:1254:6:GSM_Reset_FTP_global_var	8	static
+../Core/Src/gsm_application.c:1264:6:GSM_FTP_Parser	80	static
+../Core/Src/gsm_application.c:1303:6:GSM_Reset_Timer	4	static
+../Core/Src/gsm_application.c:1313:20:GSM_Check_Response	24	static
+../Core/Src/gsm_application.c:1329:20:extractSignalInfo	24	static
+../Core/Src/gsm_application.c:1357:6:GSM_Command	112	static
+../Core/Src/gsm_application.c:1374:6:GSM_Reset	8	static
+../Core/Src/gsm_application.c:1388:7:GSM_Find_Data_index	24	static
+../Core/Src/gsm_application.c:1414:7:GSM_Get_signal_Mode	16	static

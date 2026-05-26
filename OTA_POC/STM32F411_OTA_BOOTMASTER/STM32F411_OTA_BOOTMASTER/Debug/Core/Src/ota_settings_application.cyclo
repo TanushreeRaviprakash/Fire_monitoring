@@ -1,0 +1,12 @@
+ota_settings_application.c:86:6:OTA_Read_Settings	1
+ota_settings_application.c:99:8:OTA_Get_Data_U32	5
+ota_settings_application.c:135:7:OTA_Get_Data_U08	2
+ota_settings_application.c:159:7:OTA_Get_Data_Char	8
+ota_settings_application.c:193:6:OTA_Set_Data_char	5
+ota_settings_application.c:230:6:OTA_Set_Data_U32	5
+ota_settings_application.c:268:6:OTA_Set_Data_U08	2
+ota_settings_application.c:290:6:OTA_Write_Settings	1
+ota_settings_application.c:308:6:OTA_Check_Settings_Packet	9
+ota_settings_application.c:378:26:OTA_Check_PacketType	5
+ota_settings_application.c:412:6:OTA_Serial_Command_Parser	6
+ota_settings_application.c:453:7:tokenizer	2
